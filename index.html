@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="hi">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#090d1b">
+  <meta name="description" content="BIJHO CREATE AI — Your creative workspace powered by AI.">
+  <title>BIJHO CREATE AI — Creative Studio</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar">
+      <a class="brand" href="#" data-page="home">
+        <span class="brand-mark">B</span>
+        <span><b>BIJHO <em>CREATE</em></b><small>AI CREATIVE STUDIO</small></span>
+      </a>
+      <div class="side-label">WORKSPACE</div>
+      <nav class="nav-list">
+        <button class="nav-item active" data-page="home"><span>⌂</span> Overview</button>
+        <button class="nav-item" data-page="chat"><span>✧</span> AI Chat <i class="live-dot"></i></button>
+        <button class="nav-item" data-page="tools"><span>▦</span> AI Tools</button>
+      </nav>
+      <div class="side-label second-label">PERSONAL</div>
+      <nav class="nav-list">
+        <button class="nav-item" data-page="history"><span>◷</span> Recent Chats</button>
+        <button class="nav-item" data-page="saved"><span>☆</span> Saved Content</button>
+      </nav>
+      <div class="sidebar-bottom">
+        <div class="upgrade-card">
+          <div class="sparkle">✦</div>
+          <b>Your ideas, upgraded.</b>
+          <p>Your creative journey starts here.</p>
+          <button data-page="chat" class="mini-cta">Start creating <span>↗</span></button>
+        </div>
+        <div class="owner-row"><div class="avatar">A</div><div><b>Kushwaha Ashish</b><small>Founder workspace</small></div><span class="owner-menu">•••</span></div>
+      </div>
+    </aside>
+
+    <main class="main-area">
+      <header class="topbar">
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+        <div class="breadcrumb"><span>BIJHO CREATE</span><i>/</i><b id="pageCrumb">Overview</b></div>
+        <div class="top-actions"><span class="status-pill"><i></i> AI Workspace</span><button class="icon-btn" id="themeToggle" title="Toggle theme">◐</button><div class="top-avatar">A</div></div>
+      </header>
+
+      <section class="page active-page" id="page-home">
+        <div class="hero">
+          <div class="hero-copy">
+            <div class="eyebrow"><span class="eyebrow-star">✦</span> YOUR AI CREATIVE SPACE</div>
+            <h1>Ideas ko do<br><span>nayi pehchaan.</span></h1>
+            <p>Think it. Write it. Create it. Your all-in-one AI workspace is ready for your next big idea.</p>
+            <button class="primary-btn" data-page="chat">Start with AI <span>↗</span></button>
+          </div>
+          <div class="hero-art" aria-hidden="true">
+            <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+            <div class="core"><span>✦</span><small>BIJHO<br>AI</small></div>
+            <div class="float-card float-one">✧ <span>Imagine</span></div>
+            <div class="float-card float-two">⌘ <span>Create</span></div>
+            <div class="float-card float-three">◈ <span>Inspire</span></div>
+          </div>
+          <div class="hero-glow"></div>
+        </div>
+
+        <div class="section-heading"><div><span class="eyebrow">YOUR WORKSPACE</span><h2>What will you create today?</h2></div><span class="muted-small">Choose a starting point</span></div>
+        <div class="tool-grid">
+          <button class="tool-card featured-tool" data-tool="chat"><span class="tool-icon purple">✧</span><span class="tool-arrow">↗</span><b>AI Chat</b><p>Ask anything and explore ideas with AI.</p><small>START CONVERSATION</small></button>
+          <button class="tool-card" data-tool="writer"><span class="tool-icon blue">✎</span><span class="tool-arrow">↗</span><b>AI Writer</b><p>Create messages, applications and content.</p><small>COMING IN PHASE 2</small></button>
+          <button class="tool-card" data-tool="image"><span class="tool-icon pink">▧</span><span class="tool-arrow">↗</span><b>AI Image</b><p>Turn your imagination into visuals.</p><small>COMING IN PHASE 2</small></button>
+          <button class="tool-card" data-tool="code"><span class="tool-icon green">&lt;/&gt;</span><span class="tool-arrow">↗</span><b>AI Code</b><p>Get help with your coding projects.</p><small>COMING IN PHASE 2</small></button>
+        </div>
+        <div class="bottom-note"><div class="note-icon">✦</div><div><b>Built for curious minds.</b><p>One workspace for your questions, creativity and next big project.</p></div><span class="note-tag">BIJHO BRAND ASHISH</span></div>
+      </section>
+
+      <section class="page" id="page-chat">
+        <div class="chat-heading"><div><span class="eyebrow">YOUR AI COMPANION</span><h1>Let's create something <span>great.</span></h1><p>Ask a question, explore an idea or get help with your work.</p></div><button class="outline-btn" id="newChat">＋ New chat</button></div>
+        <div class="chat-panel">
+          <div class="chat-messages" id="chatMessages">
+            <div class="welcome-message" id="welcomeMessage"><div class="welcome-icon">✦</div><h2>Namaste, Ashish!</h2><p>Main BIJHO CREATE AI hoon. Aaj hum kya banayein?</p><div class="suggestions"><button>Ek website ka idea do</button><button>HTML code samjhao</button><button>Ek professional message likho</button></div></div>
+          </div>
+          <form class="chat-composer" id="chatForm">
+            <textarea id="messageInput" rows="1" placeholder="Message BIJHO CREATE AI..." maxlength="8000"></textarea>
+            <div class="composer-bottom"><span>AI can make mistakes. Important information verify karein.</span><button class="send-btn" id="sendBtn" type="submit" aria-label="Send message">↑</button></div>
+          </form>
+        </div>
+      </section>
+
+      <section class="page" id="page-tools">
+        <div class="page-intro"><span class="eyebrow">CREATIVE TOOLKIT</span><h1>AI Tools</h1><p>Useful creative tools — more are being built for the next phase.</p></div>
+        <div class="tool-grid all-tools">
+          <button class="tool-card featured-tool" data-tool="chat"><span class="tool-icon purple">✧</span><span class="tool-arrow">↗</span><b>AI Chat</b><p>Chat with your AI assistant.</p><small class="available">AVAILABLE NOW</small></button>
+          <button class="tool-card" data-tool="writer"><span class="tool-icon blue">✎</span><b>AI Writer</b><p>Write messages, letters and articles.</p><small>PHASE 2</small></button>
+          <button class="tool-card" data-tool="image"><span class="tool-icon pink">▧</span><b>AI Image Generator</b><p>Create images from text prompts.</p><small>PHASE 2</small></button>
+          <button class="tool-card" data-tool="code"><span class="tool-icon green">&lt;/&gt;</span><b>AI Code</b><p>Generate and understand code.</p><small>PHASE 2</small></button>
+          <button class="tool-card" data-tool="translate"><span class="tool-icon orange">文</span><b>Translator</b><p>Translate between languages.</p><small>PHASE 2</small></button>
+          <button class="tool-card" data-tool="summary"><span class="tool-icon cyan">≡</span><b>Summarizer</b><p>Turn long text into key points.</p><small>PHASE 2</small></button>
+        </div>
+      </section>
+
+      <section class="page" id="page-history">
+        <div class="page-intro"><span class="eyebrow">YOUR ACTIVITY</span><h1>Recent Chats</h1><p>Your recent conversations in this browser session.</p></div>
+        <div class="empty-state"><div>◷</div><h3>No recent chats yet</h3><p>Start an AI conversation and it will appear here during this session.</p><button class="primary-btn" data-page="chat">Start a chat ↗</button></div>
+      </section>
+
+      <section class="page" id="page-saved">
+        <div class="page-intro"><span class="eyebrow">YOUR COLLECTION</span><h1>Saved Content</h1><p>Keep your useful ideas and answers together.</p></div>
+        <div class="empty-state"><div>☆</div><h3>Your saved space is ready</h3><p>Save and organize content will be added in Phase 3.</p></div>
+      </section>
+    </main>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+  <script src="/app.js"></script>
+</body>
+</html>
